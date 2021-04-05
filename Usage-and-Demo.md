@@ -1,13 +1,13 @@
-After installing, you will get `syncbit` command in the environment path. 
+After installing, you will get the `syncbit` command in the environment path. 
 
-All you need is to write a yaml file and pass it to the application.
+All you need is to write a YAML file and pass it to the application.
 
-Search order for config file is
+The search order for the config file is
 1. OS environment key `SYNCBIT_CONFIG`
 2. CLI first argument
 3. User prompt
 
-The sample yaml file I will be using is
+The sample YAML file I will be using is
 
 ```yaml
 settings:
@@ -32,3 +32,15 @@ files:
       path: "/opt/my-website"
       adaptor: Server2
 ```
+
+After you have the config file ready, simply run the following command
+
+```bash
+# for Linux / MacOS users
+SYNCBIT_CONFIG=config.yaml syncbit
+
+# For Linux / MacOS / Windows users
+syncbit config.yaml
+```
+
+Here is the loom video https://www.loom.com/share/08d221dfd3984e0dbd53bac4d6ec5170
