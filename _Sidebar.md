@@ -1,6 +1,0 @@
-+ [About Syncbit](https://github.com/tbhaxor/syncbit/wiki)
-+ [Installation and Requirements](https://github.com/tbhaxor/syncbit/wiki/Installation)
-+ [Usage and Demo](https://github.com/tbhaxor/syncbit/wiki/Usage-and-Demo)
-+ [Understading Configuration Files](https://github.com/tbhaxor/syncbit/wiki/Writing-Configuration-File)
-+ [All About Hooks and Events](https://github.com/tbhaxor/syncbit/wiki/Hooks-and-Events)
-+ [Developer Guide and Contribution Guidelines](https://github.com/tbhaxor/syncbit/wiki/Development-Guide)
