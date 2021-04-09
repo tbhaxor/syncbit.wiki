@@ -41,7 +41,7 @@ files:
       adaptor: Server1
       pre-backup:
         - some command to run in /root/test1 before zipping the source directory
-      post-backup
+      post-backup:
         - some command to run in /root/test1 after zipping the source directory
       pre-download:
         - some command to run in /root/test1 before downloading the zip file from the source directory to staging
