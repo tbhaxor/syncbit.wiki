@@ -346,4 +346,61 @@ Commands listed in this hook will be executed **after downloading** the zip to t
 
 Contains information about destination directory where the source directory will be restored
 
-##### 
+##### File.[].Dest.Path
+
+`property` **files.[].dest.path**
+
+`type` **String**
+
+`expected value` **Destination path where the zip will be restored**
+
+
+##### File.[].Dest.Adaptor
+
+`property` **files.[].src.adaptor**
+
+`type` **String**
+
+`expected value` **Name of the adaptor from [adaptors](#adaptors)**
+
+##### File.[].Dest.PreUpload
+
+`property` **files.[].src.pre-upload**
+
+`type` **[]String**
+
+`expected value` **List of commands to be executed sequentially**
+
+Commands listed in this hook will be executed **before uploading** the zip from the local temp directory to the remotes' temp directory. This scoped hook will be executed in the **HOME DIRECTORY** of the destination server
+
+
+##### File.[].Dest.PostUpload
+
+`property` **files.[].dest.post-upload**
+
+`type` **[]String**
+
+`expected value` **List of commands to be executed sequentially**
+
+Commands listed in this hook will be executed **after uploading** the zip from the local temp directory to the remotes' temp directory. This scoped hook will be executed in the **HOME DIRECTORY** of the destination server
+
+##### File.[].Dest.PreRestore
+
+`property` **files.[].src.pre-download**
+
+`type` **[]String**
+
+`expected value` **List of commands to be executed sequentially**
+
+Commands listed in this hook will be executed **before restoring** the zip from the remotes' temp directory to the remotes' target directory. This scoped hook will be executed in the **HOME DIRECTORY** of the destination server
+
+##### File.[].Src.PostRestore
+
+`property` **files.[].dest.post-restore**
+
+`type` **[]String**
+
+`expected value` **List of commands to be executed sequentially**
+
+Commands listed in this hook will be executed **after restoring** the zip from the remotes' temp directory to the remotes' target directory. This scoped hook will be executed in the **TARGET DIRECTORY** of the destination server
+
