@@ -21,7 +21,7 @@ global:
   hooks:
     pre-backup:
       - some command to run before zipping the source directory
-    post-backup
+    post-backup:
       - some command to run after zipping the source directory
     pre-download:
       - some command to run before downloading the zip file from the source directory to staging
