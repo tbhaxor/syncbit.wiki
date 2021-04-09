@@ -151,7 +151,7 @@ If there is no password, you must set this property **empty**
 
 `default` **22**
 
-Sometimes sysadmins use a different port for running SSH service to prevent attacks on the default SSH port. Enter the port of SSH if its not 22.
+Sometimes sysadmins use a different port for running SSH service to prevent attacks on the default SSH port. Enter the port of SSH if it's not 22.
 
 ### Global
 
@@ -173,7 +173,7 @@ The scripts are executed before and after the following events:
 1. Backup: zipping source directory
 2. Download: downloading the zipped file to the staging server
 3. Upload: uploading the zipped file from staging to destination server's temporary directory
-4. Restore: unzipping the file in temporary directory of destination server to the target destination path
+4. Restore: unzipping the file in the temporary directory of the destination server to the target destination path
 
 ##### Global.Hooks.PreBackup
 
@@ -271,7 +271,7 @@ Commands listed in this hook will be executed **after unzipping** the file from 
 
 `type` **[]Object**
 
-List of all the source and destination directories other informations like adaptor name and hooks
+List of all the source and destination directories other information like adaptor name and hooks
 
 #### File.[].Src
 
@@ -279,7 +279,64 @@ List of all the source and destination directories other informations like adapt
 
 `type` **[]Object**
 
-Contains information about source directory to be backed up and transfered
+Contains information about source directory to be backed up and transferred
+
+##### File.[].Src.Path
+
+
+`property` **files.[].src.path**
+
+`type` **String**
+
+`expected value` **Source path to be transferred**
+
+##### File.[].Src.Adaptor
+
+`property` **files.[].src.adaptor**
+
+`type` **String**
+
+`expected value` **Name of the adaptor from [adaptors](#adaptors)**
+
+##### File.[].Src.PreBackup
+
+`property` **files.[].src.pre-backup**
+
+`type` **[]String**
+
+`expected value` **List of commands to be executed sequentially**
+
+Commands listed in this hook will be executed **before zipping** the source directory and **IN THE SOURCE DIRECTORY**
+
+##### File.[].Src.PostBackup
+
+`property` **files.[].src.post-backup**
+
+`type` **[]String**
+
+`expected value` **List of commands to be executed sequentially**
+
+Commands listed in this hook will be executed **after zipping** the source directory and **IN THE SOURCE DIRECTORY**
+
+##### File.[].Src.PreDownload
+
+`property` **files.[].src.pre-download**
+
+`type` **[]String**
+
+`expected value` **List of commands to be executed sequentially**
+
+Commands listed in this hook will be executed **before downloading** the zip to the local directory. This will be executed **IN THE SOURCE DIRECTORY** on remote
+
+##### File.[].Src.PostDownload
+
+`property` **files.[].src.post-download**
+
+`type` **[]String**
+
+`expected value` **List of commands to be executed sequentially**
+
+Commands listed in this hook will be executed **after downloading** the zip to the local directory. This will be executed **IN THE SOURCE DIRECTORY** on remote
 
 #### File.[].Dest
 
@@ -288,3 +345,5 @@ Contains information about source directory to be backed up and transfered
 `type` **[]Object**
 
 Contains information about destination directory where the source directory will be restored
+
+##### 
